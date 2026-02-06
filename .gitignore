@@ -1,0 +1,6 @@
+/tests/
+/.trae/
+/zdbk/__pycache__/
+/*.json
+/*.xlsx
+/*.log
